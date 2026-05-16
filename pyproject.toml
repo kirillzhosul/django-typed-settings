@@ -13,7 +13,7 @@ packages = [{ include = "django_typed_settings" }]
 
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.12.0"
-pytest = "^8.4.1"
+pytest = "^9.0.3"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
