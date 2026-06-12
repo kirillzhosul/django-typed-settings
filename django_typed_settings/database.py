@@ -1,6 +1,6 @@
 from typing import Any, Literal, NotRequired, TypedDict, Unpack
 
-from django_typed_settings.environ import env_key, env_key_required
+from django_typed_settings.keys import env_key, env_key_required
 
 type KNOWN_ENGINES = Literal[
     "django.db.backends.postgresql",

@@ -1,4 +1,4 @@
-from django_typed_settings.environ import env_key, env_key_required
+from django_typed_settings.keys import env_key, env_key_required
 
 from .exceptions import DjangoSettingsInvalidLoggingLevelError
 from .spec import LOGGING_LEVEL_T, LOGGING_LEVELS

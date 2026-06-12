@@ -5,16 +5,17 @@ Type validation for bare django configuration settings system.
 """
 
 from .database import env_key_database
-from .environ import (
-    env_key,
-    env_key_flag,
-    env_key_required,
-    env_key_sequence,
-)
+from .environ import Env, Environ
 from .exceptions import (
     DjangoSettingsInvalidFlagValueError,
     DjangoSettingsKeyValueError,
     DjangoSettingsMissingRequiredKeyError,
+)
+from .keys import (
+    env_key,
+    env_key_flag,
+    env_key_required,
+    env_key_sequence,
 )
 from .logging import (
     DjangoSettingsInvalidLoggingLevelError,
@@ -29,6 +30,8 @@ __all__ = [
     "DjangoSettingsKeyValueError",
     "DjangoSettingsInvalidLoggingLevelError",
     "django_logging_configuration",
+    "Environ",
+    "Env",
     "env_key",
     "env_key_flag",
     "env_key_required",

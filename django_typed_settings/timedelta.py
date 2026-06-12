@@ -1,6 +1,6 @@
 from datetime import timedelta
 
-from django_typed_settings.environ import env_key
+from django_typed_settings.keys import env_key
 from django_typed_settings.exceptions import DjangoSettingsMissingRequiredKeyError
 
 
